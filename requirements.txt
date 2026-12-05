@@ -1,0 +1,12 @@
+streamlit>=1.38.0
+pandas>=2.0.0
+numpy>=1.26.0,<2.3.0
+scikit-learn>=1.4.0
+networkx>=3.2
+plotly>=5.20.0
+dowhy>=0.11.1
+econml>=0.15.0
+tigramite>=5.2.5
+pyvis>=0.3.2
+pytest>=8.0.0
+
